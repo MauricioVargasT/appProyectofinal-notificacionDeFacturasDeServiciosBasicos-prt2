@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FacturaPro</string>
+    <string name="title_activity_main">FacturaPro</string>
+    <string name="package_name">com.tuempresa.facturapro</string>
+    <string name="custom_url_scheme">com.tuempresa.facturapro</string>
+</resources>
